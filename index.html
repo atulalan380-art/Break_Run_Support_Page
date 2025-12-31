@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Break Run - Support</title>
+  <style>
+:root{
+  --bg:#0b0b0b;
+  --card:#ffffff;
+  --ink:#000000;
+  --muted:#2b2b2b;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#ffffff;
+  font-family: ui-rounded, "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif;
+  line-height:1.6;
+}
+.wrap{
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 18px 56px;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:18px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.badge{
+  width:54px;
+  height:54px;
+  border-radius:18px;
+  background:var(--card);
+  position:relative;
+  flex:0 0 auto;
+  box-shadow: 0 10px 24px rgba(0,0,0,.35);
+}
+.badge:before{
+  content:"";
+  position:absolute;
+  inset:12px 10px 14px 10px;
+  background:#fff;
+  border:4px solid #000;
+  border-radius: 18px 22px 16px 24px;
+  transform: rotate(-6deg);
+}
+.badge:after{
+  content:"";
+  position:absolute;
+  width:20px;
+  height:8px;
+  left:50%;
+  top:50%;
+  transform: translate(-50%,-5%) rotate(-6deg);
+  border:4px solid #000;
+  border-left:0;
+  border-right:0;
+  border-top:0;
+  border-radius: 0 0 12px 12px;
+}
+h1{
+  margin:0;
+  font-size: 34px;
+  letter-spacing: .5px;
+}
+nav a{
+  color:#fff;
+  text-decoration:none;
+  padding:10px 12px;
+  border-radius:14px;
+  border:2px solid rgba(255,255,255,.22);
+}
+nav a:hover{border-color: rgba(255,255,255,.55);}
+.card{
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 26px;
+  padding: 18px 18px;
+  margin-top: 14px;
+  position: relative;
+  box-shadow: 0 14px 34px rgba(0,0,0,.35);
+}
+.card:before{
+  content:"";
+  position:absolute;
+  inset:-3px;
+  border:3px solid #000;
+  border-radius: 30px;
+  pointer-events:none;
+  transform: rotate(-.25deg);
+}
+.card h2{
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+.card p{margin: 10px 0;}
+ul{margin:10px 0 0 18px; padding:0}
+li{margin:6px 0}
+.small{
+  color: var(--muted);
+  font-size: 14px;
+}
+hr{
+  border:0;
+  height:1px;
+  background: rgba(0,0,0,.12);
+  margin: 14px 0;
+}
+footer{
+  margin-top: 18px;
+  color: rgba(255,255,255,.7);
+  font-size: 13px;
+}
+a.inline{
+  color:#000;
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="badge" aria-hidden="true"></div>
+        <div>
+          <h1>Break Run</h1>
+          <div class="small">Support • FAQs • Contact</div>
+        </div>
+      </div>
+      <nav>
+        <a href="./index.html">Support</a>
+        <a href="./privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>About the Game</h2>
+      <p>
+        Break Run is a minimalist reflex runner. Your character runs forward in a single lane,
+        and the only action is <strong>Tap to Punch</strong>. Time your punch to break incoming obstacles
+        and survive as long as possible.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>How to Play</h2>
+      <ul>
+        <li>Portrait mode gameplay.</li>
+        <li><strong>Tap anywhere</strong> to punch.</li>
+        <li>Punch at the right time to break the obstacle.</li>
+        <li>If you hit an obstacle without breaking it, the run ends.</li>
+        <li>Score increases as you break obstacles and survive longer.</li>
+      </ul>
+      <hr />
+      <div class="small">
+        Note: If your final build uses a different tap zone or timing window, update this section accordingly.
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>FAQs</h2>
+      <p><strong>Why did I get Game Over?</strong><br />
+        You collided with an obstacle because the punch was late or missed the timing window.
+      </p>
+      <p><strong>Is Break Run playable offline?</strong><br />
+        Yes, the game can be played without an internet connection.
+      </p>
+      <p><strong>How do I restart?</strong><br />
+        Use the restart option on the Game Over screen to start a new run.
+      </p>
+      <p><strong>Does the game save progress?</strong><br />
+        High scores and basic settings may be stored locally on your device.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Contact Us</h2>
+      <p>
+        For support or feedback, email us at:<br />
+        <strong>languor_aircrew_9l@icloud.com</strong>
+      </p>
+      <p class="small">
+        When reporting an issue, please include your device model and iOS version if possible.
+      </p>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Break Run • <a class="inline" href="./privacy.html">Privacy Policy</a>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

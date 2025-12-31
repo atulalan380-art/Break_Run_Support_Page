@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Break Run - Privacy Policy</title>
+  <style>
+:root{
+  --bg:#0b0b0b;
+  --card:#ffffff;
+  --ink:#000000;
+  --muted:#2b2b2b;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#ffffff;
+  font-family: ui-rounded, "Arial Rounded MT Bold", "Trebuchet MS", Arial, sans-serif;
+  line-height:1.6;
+}
+.wrap{
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 18px 56px;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:18px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:14px;
+}
+.badge{
+  width:54px;
+  height:54px;
+  border-radius:18px;
+  background:var(--card);
+  position:relative;
+  flex:0 0 auto;
+  box-shadow: 0 10px 24px rgba(0,0,0,.35);
+}
+.badge:before{
+  content:"";
+  position:absolute;
+  inset:12px 10px 14px 10px;
+  background:#fff;
+  border:4px solid #000;
+  border-radius: 18px 22px 16px 24px;
+  transform: rotate(-6deg);
+}
+.badge:after{
+  content:"";
+  position:absolute;
+  width:20px;
+  height:8px;
+  left:50%;
+  top:50%;
+  transform: translate(-50%,-5%) rotate(-6deg);
+  border:4px solid #000;
+  border-left:0;
+  border-right:0;
+  border-top:0;
+  border-radius: 0 0 12px 12px;
+}
+h1{
+  margin:0;
+  font-size: 34px;
+  letter-spacing: .5px;
+}
+nav a{
+  color:#fff;
+  text-decoration:none;
+  padding:10px 12px;
+  border-radius:14px;
+  border:2px solid rgba(255,255,255,.22);
+}
+nav a:hover{border-color: rgba(255,255,255,.55);}
+.card{
+  background: var(--card);
+  color: var(--ink);
+  border-radius: 26px;
+  padding: 18px 18px;
+  margin-top: 14px;
+  position: relative;
+  box-shadow: 0 14px 34px rgba(0,0,0,.35);
+}
+.card:before{
+  content:"";
+  position:absolute;
+  inset:-3px;
+  border:3px solid #000;
+  border-radius: 30px;
+  pointer-events:none;
+  transform: rotate(-.25deg);
+}
+.card h2{
+  margin: 0 0 8px;
+  font-size: 22px;
+}
+.card p{margin: 10px 0;}
+ul{margin:10px 0 0 18px; padding:0}
+li{margin:6px 0}
+.small{
+  color: var(--muted);
+  font-size: 14px;
+}
+hr{
+  border:0;
+  height:1px;
+  background: rgba(0,0,0,.12);
+  margin: 14px 0;
+}
+footer{
+  margin-top: 18px;
+  color: rgba(255,255,255,.7);
+  font-size: 13px;
+}
+a.inline{
+  color:#000;
+  text-decoration: underline;
+}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="badge" aria-hidden="true"></div>
+        <div>
+          <h1>Privacy Policy</h1>
+          <div class="small">Break Run</div>
+        </div>
+      </div>
+      <nav>
+        <a href="./index.html">Support</a>
+        <a href="./privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <section class="card">
+      <h2>Overview</h2>
+      <p>
+        This Privacy Policy explains how Break Run handles user data.
+        If you have questions, contact us at <strong>languor_aircrew_9l@icloud.com</strong>.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Data We Collect</h2>
+      <p><strong>We do not collect personal information.</strong></p>
+      <p>
+        Break Run does not collect, store, or share personal data such as name, phone number, address,
+        precise location, contacts, photos, or identifiers.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Gameplay Data</h2>
+      <p>
+        The game may store basic gameplay information locally on your device (for example, high score or settings).
+        This information stays on your device and is not transmitted to us.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Third-Party Services</h2>
+      <p>
+        By default, Break Run does not use third-party analytics or advertising SDKs.
+        If you add analytics or ads in the future, update this policy to disclose the provider(s) and the data they collect.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Children’s Privacy</h2>
+      <p>
+        Break Run does not knowingly collect personal information from children.
+        If you believe a child has provided personal information, please contact us and we will take appropriate steps.
+      </p>
+    </section>
+
+    <section class="card">
+      <h2>Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this page.
+      </p>
+      <p class="small">Last updated: 31 Dec 2025</p>
+    </section>
+
+    <footer>
+      © <span id="y"></span> Break Run • <a class="inline" href="./index.html">Support</a>
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
